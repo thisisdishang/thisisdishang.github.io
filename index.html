@@ -18,6 +18,9 @@
   <meta name="twitter:description" content="Portfolio of Dishang H. Rana, Full Stack Java Developer.">
   <meta name="twitter:image" content="https://thisisdishang.github.io/assets/img/preview.png">
   <link rel="canonical" href="https://thisisdishang.github.io/">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Sora:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="assets/img/favicon/favicon-16x16.png">
   <link rel="apple-touch-icon" href="assets/img/favicon/apple-touch-icon.png">
@@ -34,7 +37,7 @@
     <aside class="identity-panel">
       <div class="identity-top">
         <img src="assets/img/passport-new.jpeg" alt="Dishang H. Rana">
-        <h1>Dishang H. Rana</h1>
+        <h1>Dishang H. Rana <img class="india-flag" src="https://upload.wikimedia.org/wikipedia/en/4/41/Flag_of_India.svg" alt="Indian flag"></h1>
       </div>
 
       <div class="role-card">
@@ -49,10 +52,18 @@
       </dl>
 
       <div class="identity-links">
-        <a href="https://github.com/thisisdishang/" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-        <a href="http://linkedin.com/in/thisisdishang" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
-        <a href="https://www.instagram.com/thisisdishang/" target="_blank" rel="noopener noreferrer">Instagram ↗</a>
-        <a href="mailto:dishangkumarrana@gmail.com">Email ↗</a>
+        <a href="https://github.com/thisisdishang/" target="_blank" rel="noopener noreferrer" aria-label="Dishang on GitHub">
+          <img class="social-dark" src="assets/img/social/logo-github-green.svg" alt="">
+          <img class="social-light" src="assets/img/social/logo-github-blue.svg" alt="">
+        </a>
+        <a href="http://linkedin.com/in/thisisdishang" target="_blank" rel="noopener noreferrer" aria-label="Dishang on LinkedIn">
+          <img class="social-dark" src="assets/img/social/logo-linkedin-green.svg" alt="">
+          <img class="social-light" src="assets/img/social/logo-linkedin-blue.svg" alt="">
+        </a>
+        <a href="https://www.instagram.com/thisisdishang/" target="_blank" rel="noopener noreferrer" aria-label="Dishang on Instagram">
+          <img class="social-dark" src="assets/img/social/logo-ig-green.svg" alt="">
+          <img class="social-light" src="assets/img/social/logo-ig-blue.svg" alt="">
+        </a>
       </div>
 
       <p class="brand-note">Powered by Rana Corporation 2026<br>© 2026 Rana Corporation. All rights reserved.</p>
@@ -76,8 +87,8 @@
           <div class="about-layout">
             <p class="about-lead">I’m a software developer who likes turning <mark>complex problems</mark> into clear, useful solutions.</p>
             <div class="about-copy">
-              <p>Recent MCA graduate from The Maharaja Sayajirao University of Baroda, working across Java, Spring, Android, Flutter, web technologies, databases, and .NET.</p>
-              <p>Currently a Full Stack Java Developer at NJ Technologies, NJ Group, Surat. I value practical engineering, steady learning, and teams where useful ideas become reliable software.</p>
+              <p><strong>MCA graduate</strong> from <strong>The Maharaja Sayajirao University of Baroda</strong>, working across <mark>Java</mark>, <mark>Spring</mark>, <mark>Android</mark>, <mark>Flutter</mark>, web technologies, and <mark>database </mark>technologies.</p>
+              <p>Currently serving as <strong>Deputy Assistant Manager – Development</strong> at <strong>NJ Technologies, NJ Group, Surat</strong>. I value <mark>practical engineering</mark>, <mark>steady learning</mark>, and teams where useful ideas become reliable software.</p>
             </div>
             <blockquote class="about-quote">
               “Don’t be afraid to give up the good to go for the great.”
@@ -119,7 +130,7 @@
                     <small>2023–2025</small>
                   </div>
                   <a href="https://msubaroda.ac.in/" target="_blank" rel="noopener noreferrer" class="education-logo-link">
-                    <img src="assets/img/education/education.svg" alt="The Maharaja Sayajirao University of Baroda">
+                    <img src="assets/img/education/msu.png" alt="The Maharaja Sayajirao University of Baroda">
                   </a>
                 </li>
                 <li>
@@ -187,66 +198,67 @@
         <article class="page" id="panel-skills" role="tabpanel" aria-labelledby="tab-skills" data-panel="skills">
           <header class="page-title"><span>04</span><h2>Skills</h2></header>
           <div class="toolkit-grid">
-            <section>
-              <span>01</span><h3>Languages</h3>
-              <div class="tool-icons">
-                <img src="assets/img/languages/Java-Dark.svg" alt="Java" title="Java">
-                <img src="assets/img/languages/Dart-Dark.svg" alt="Dart" title="Dart">
-                <img src="assets/img/languages/CS.svg" alt="C#" title="C#">
-                <img src="assets/img/languages/Python-Dark.svg" alt="Python" title="Python">
-                <img src="assets/img/languages/CPP.svg" alt="C++" title="C++">
-                <img src="assets/img/languages/C.svg" alt="C" title="C">
-                <img src="assets/img/languages/Bash-Dark.svg" alt="Bash" title="Bash">
-                <img src="assets/img/languages/VB.NET.svg" alt="VB.NET" title="VB.NET">
+            <section class="skill-card skill-languages">
+              <header><span>01</span><h3>Languages</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Java-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Java-Light.svg" alt=""></span><span>Java</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Dart-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Dart-Light.svg" alt=""></span><span>Dart</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Python-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Python-Light.svg" alt=""></span><span>Python</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/C.svg" alt=""></span><span>C</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Bash-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Bash-Light.svg" alt=""></span><span>Bash</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Regex-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Regex-Light.svg" alt=""></span><span>Regex</span></div>
               </div>
             </section>
-            <section>
-              <span>02</span><h3>Frameworks</h3>
-              <div class="tool-icons">
-                <img src="assets/img/frameworks/Spring-Dark.svg" alt="Spring" title="Spring">
-                <img src="assets/img/frameworks/Flutter-Dark.svg" alt="Flutter" title="Flutter">
-                <img src="assets/img/frameworks/DotNet.svg" alt=".NET" title=".NET">
+            <section class="skill-card skill-frameworks">
+              <header><span>02</span><h3>Frameworks</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Spring-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Spring-Light.svg" alt=""></span><span>Spring</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Flutter-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Flutter-Light.svg" alt=""></span><span>Flutter</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Hibernate-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Hibernate-Light.svg" alt=""></span><span>Hibernate</span></div>
               </div>
             </section>
-            <section>
-              <span>03</span><h3>Data</h3>
-              <div class="tool-icons">
-                <img src="assets/img/database/MySQL-Dark.svg" alt="MySQL" title="MySQL">
-                <img src="assets/img/database/Firebase-Dark.svg" alt="Firebase" title="Firebase">
-                <img src="assets/img/database/SQLite.svg" alt="SQLite" title="SQLite">
+            <section class="skill-card skill-data">
+              <header><span>03</span><h3>Databases</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/MySQL-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/MySQL-Light.svg" alt=""></span><span>MySQL</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Firebase-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Firebase-Light.svg" alt=""></span><span>Firebase</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/SQLite.svg" alt=""></span><span>SQLite</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Redis-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Redis-Light.svg" alt=""></span><span>Redis</span></div>
               </div>
             </section>
-            <section>
-              <span>04</span><h3>Web</h3>
-              <div class="tool-icons">
-                <img src="assets/img/webtech/HTML.svg" alt="HTML" title="HTML">
-                <img src="assets/img/webtech/CSS.svg" alt="CSS" title="CSS">
-                <img src="assets/img/webtech/JavaScript.svg" alt="JavaScript" title="JavaScript">
-                <img src="assets/img/webtech/JSP.svg" alt="JSP" title="JSP">
-                <img src="assets/img/webtech/Bootstrap.svg" alt="Bootstrap" title="Bootstrap">
-                <img src="assets/img/webtech/TailwindCSS-Dark.svg" alt="Tailwind CSS" title="Tailwind CSS">
+            <section class="skill-card skill-web">
+              <header><span>04</span><h3>Web Technologies</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/HTML.svg" alt=""></span><span>HTML</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/CSS.svg" alt=""></span><span>CSS</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/JavaScript.svg" alt=""></span><span>JavaScript</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/JSP-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/JSP-Light.svg" alt=""></span><span>JSP</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/Bootstrap.svg" alt=""></span><span>Bootstrap</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/TailwindCSS-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/TailwindCSS-Light.svg" alt=""></span><span>Tailwind CSS</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/PHP-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/PHP-Light.svg" alt=""></span><span>PHP</span></div>
               </div>
             </section>
-            <section>
-              <span>05</span><h3>Editors</h3>
-              <div class="tool-icons">
-                <img src="assets/img/editors/Apache_NetBeans.svg" alt="Apache NetBeans" title="Apache NetBeans">
-                <img src="assets/img/editors/Idea-Dark.svg" alt="IntelliJ IDEA" title="IntelliJ IDEA">
-                <img src="assets/img/editors/AndroidStudio-Dark.svg" alt="Android Studio" title="Android Studio">
-                <img src="assets/img/editors/VisualStudio-Dark.svg" alt="Visual Studio" title="Visual Studio">
-                <img src="assets/img/editors/VSCode-Dark.svg" alt="VS Code" title="VS Code">
-                <img src="assets/img/editors/Jupyter_Notebook.svg" alt="Jupyter Notebook" title="Jupyter Notebook">
+            <section class="skill-card skill-editors">
+              <header><span>05</span><h3>Editors</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/editors/Apache_NetBeans.svg" alt=""></span><span>NetBeans</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Idea-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Idea-Light.svg" alt=""></span><span>IntelliJ IDEA</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/AndroidStudio-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/AndroidStudio-Light.svg" alt=""></span><span>Android Studio</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/VSCode-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/VSCode-Light.svg" alt=""></span><span>VS Code</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Jupyter-Notebook-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Jupyter-Notebook-Light.svg" alt=""></span><span>Jupyter Notebook</span></div>
               </div>
             </section>
-            <section>
-              <span>06</span><h3>Other Tools</h3>
-              <div class="tool-icons">
-                <img src="assets/img/tools/Git.svg" alt="Git" title="Git">
-                <img src="assets/img/tools/Github-Dark.svg" alt="GitHub" title="GitHub">
-                <img src="assets/img/tools/Gradle-Dark.svg" alt="Gradle" title="Gradle">
-                <img src="assets/img/tools/Maven-Dark.svg" alt="Maven" title="Maven">
-                <img src="assets/img/tools/Postman.svg" alt="Postman" title="Postman">
-                <img src="assets/img/tools/Linux-Dark.svg" alt="Linux" title="Linux">
+            <section class="skill-card skill-workflow">
+              <header><span>06</span><h3>Workflow &amp; Tools</h3></header>
+              <div class="skill-items">
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/Git.svg" alt=""></span><span>Git</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Github-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Github-Light.svg" alt=""></span><span>GitHub</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/GitLab-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/GitLab-Light.svg" alt=""></span><span>GitLab</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Gradle-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Gradle-Light.svg" alt=""></span><span>Gradle</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Maven-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Maven-Light.svg" alt=""></span><span>Maven</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-neutral" src="assets/img/skill-icons/Postman.svg" alt=""></span><span>Postman</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Linux-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Linux-Light.svg" alt=""></span><span>Linux</span></div>
+                <div class="skill-item"><span class="skill-icon"><img class="icon-dark" src="assets/img/skill-icons/Markdown-Dark.svg" alt=""><img class="icon-light" src="assets/img/skill-icons/Markdown-Light.svg" alt=""></span><span>Markdown</span></div>
               </div>
             </section>
           </div>
@@ -259,16 +271,30 @@
               <p>Have a useful idea or opportunity?</p>
               <h3>Let’s talk.</h3>
               <a href="mailto:dishangkumarrana@gmail.com">dishangkumarrana@gmail.com ↗</a>
-              <div class="map-shell" id="map-shell">
-                <button class="load-map" id="load-map" type="button">Load interactive Surat map</button>
-              </div>
             </div>
             <form id="contact-form" novalidate>
-              <label for="fullname">Name<input id="fullname" name="fullname" type="text" autocomplete="name" required></label>
-              <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
-              <label for="message">Message<textarea id="message" name="message" rows="4" required></textarea></label>
+              <label for="fullname">Name<input id="fullname" name="fullname" type="text" autocomplete="name" placeholder="Your name" required></label>
+              <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required></label>
+              <label for="message">
+                <span>Short note <em>(optional)</em></span>
+                <textarea id="message" name="message" rows="4" placeholder="Hi Dishang, I’d like to discuss an opportunity or project with you."></textarea>
+                <small>Or share a few words about a project or opportunity.</small>
+              </label>
               <button type="submit"><span class="submit-label">Send message</span><b>↗</b></button>
               <p id="form-status" role="status" aria-live="polite"></p>
+              <div class="map-shell">
+                <iframe
+                  class="contact-map"
+                  title="Map of Surat, Gujarat"
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d215497.66622103166!2d72.65747188205489!3d21.15944056645878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sSurat%2C%20Gujarat!5e1!3m2!1sen!2sin!4v1746201817452!5m2!1sen!2sin"
+                  width="100%"
+                  height="400"
+                  style="border:0;"
+                  allowfullscreen=""
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
             </form>
           </div>
         </article>
@@ -281,7 +307,7 @@
 
     const tabs = [...document.querySelectorAll(".tab")];
     const panels = [...document.querySelectorAll("[data-panel]")];
-    function showPage(name) {
+    function showPage(name, updateHistory = true) {
       tabs.forEach(tab => {
         const active = tab.dataset.page === name;
         tab.classList.toggle("active", active);
@@ -289,7 +315,7 @@
         tab.tabIndex = active ? 0 : -1;
       });
       panels.forEach(panel => panel.classList.toggle("active", panel.dataset.panel === name));
-      if (location.hash.slice(1) !== name) history.replaceState(null, "", "#" + name);
+      if (updateHistory && location.hash.slice(1) !== name) history.pushState(null, "", "#" + name);
     }
     tabs.forEach((tab, index) => {
       tab.addEventListener("click", () => showPage(tab.dataset.page));
@@ -305,12 +331,29 @@
         showPage(tabs[next].dataset.page);
       });
     });
-    const initialPage = location.hash.slice(1) === "toolkit" ? "skills" : location.hash.slice(1);
-    if (tabs.some(tab => tab.dataset.page === initialPage)) showPage(initialPage);
+    const rawInitialPage = location.hash.slice(1);
+    const initialPage = !rawInitialPage
+      ? "about"
+      : rawInitialPage === "toolkit"
+        ? "skills"
+        : rawInitialPage;
+    showPage(tabs.some(tab => tab.dataset.page === initialPage) ? initialPage : "about", false);
+    if (!rawInitialPage) history.replaceState(null, "", "#about");
+    if (rawInitialPage === "toolkit") history.replaceState(null, "", "#skills");
     window.addEventListener("hashchange", () => {
       const rawName = location.hash.slice(1);
-      const name = rawName === "toolkit" ? "skills" : rawName;
-      if (tabs.some(tab => tab.dataset.page === name)) showPage(name);
+      if (rawName === "toolkit") {
+        history.replaceState(null, "", "#skills");
+        showPage("skills", false);
+        return;
+      }
+      const name = rawName;
+      if (tabs.some(tab => tab.dataset.page === name)) showPage(name, false);
+      else if (!rawName) showPage("about", false);
+      else {
+        history.replaceState(null, "", "#about");
+        showPage("about", false);
+      }
     });
 
     const themeToggle = document.getElementById("theme-toggle");
@@ -342,17 +385,6 @@
     document.getElementById("project-prev").addEventListener("click", () => { projectPage = (projectPage + 2) % 3; showProjects(); });
     document.getElementById("project-next").addEventListener("click", () => { projectPage = (projectPage + 1) % 3; showProjects(); });
 
-    document.getElementById("load-map").addEventListener("click", () => {
-      const iframe = document.createElement("iframe");
-      iframe.className = "contact-map";
-      iframe.title = "Map of Surat, Gujarat";
-      iframe.loading = "lazy";
-      iframe.referrerPolicy = "no-referrer-when-downgrade";
-      iframe.allowFullscreen = true;
-      iframe.src = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d215497.66622103166!2d72.65747188205489!3d21.15944056645878!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be04e59411d1563%3A0xfe4558290938b042!2sSurat%2C%20Gujarat!5e1!3m2!1sen!2sin!4v1746201817452!5m2!1sen!2sin";
-      document.getElementById("map-shell").replaceChildren(iframe);
-    });
-
     const form = document.getElementById("contact-form");
     const status = document.getElementById("form-status");
     form.addEventListener("submit", async event => {
@@ -362,7 +394,7 @@
       const message = document.getElementById("message").value.trim();
       if (fullname.length < 2) return status.textContent = "Please enter a valid name.";
       if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return status.textContent = "Please enter a valid email address.";
-      if (message.length < 10) return status.textContent = "Message should be at least 10 characters.";
+      if (message && message.length < 10) return status.textContent = "Short note should be at least 10 characters.";
       if (!window.emailjs || document.documentElement.dataset.emailjsUnavailable === "true") {
         return status.textContent = "Email service is blocked or unavailable.";
       }
@@ -370,15 +402,12 @@
       button.disabled = true;
       button.querySelector(".submit-label").textContent = "Sending…";
       try {
-        await emailjs.send("service_50fj19i", "template_8ecydfa", {fullname,email,message});
+        await emailjs.send("service_50fj19i", "template_8ecydfa", {fullname,email,message: message || "No short note provided."});
         form.reset();
         status.textContent = "Message sent successfully.";
       } catch (error) {
         console.error(error);
-        const detail = error && (error.text || error.message);
-        status.textContent = detail
-          ? "Couldn’t send: " + detail
-          : "Couldn’t send. Please try again or email me directly.";
+        status.textContent = "Couldn’t send right now. Please try again or email me directly.";
       } finally {
         button.disabled = false;
         button.querySelector(".submit-label").textContent = "Send message";
